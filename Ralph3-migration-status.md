@@ -6,7 +6,7 @@
 | business_line | :white_check_mark: | ralph3_business_line       |
 | database      | :no_entry_sign:    | -                          |
 | environment   | :white_check_mark: | ralph3_service_environment |
-| owner         | :x:                | ????                       |
+| owner         | :white_check_mark: | -                          |
 | profit_center | :white_check_mark: | ralph3_profit_center       |
 | san           | :no_entry_sign:    | -                          |
 | service       | :white_check_mark: | ralph3_service_environment |
