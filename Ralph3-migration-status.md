@@ -2,7 +2,7 @@
 |---------------|--------------------|----------------------------|
 | asset         | :white_check_mark: | ralph3_asset               |
 | asset_model   | :white_check_mark: | ralph3_asset_model         |
-| blade_server  | :x:                | ????                       |
+| blade_server  | :x:                | [WIP] ralph3_blade_server  |
 | business_line | :white_check_mark: | ralph3_business_line       |
 | database      | :no_entry_sign:    | -                          |
 | environment   | :white_check_mark: | ralph3_service_environment |
